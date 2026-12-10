@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-transformers
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_transformers-${{ version }}.tar.gz
-  sha256: 95e5fe59993873f9750af8c0d581f386ff908762c5fbfcbd36f5465468ece1ae
+  sha256: d8cdc156bc3627822d32cf90f9c3636b0d8b230042ecd4b3af6036c6ff64ee29
 
 build:
   number: 0
