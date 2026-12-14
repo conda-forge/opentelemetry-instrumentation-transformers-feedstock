@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-transformers
-  version: "0.64.0"
+  version: "0.64.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_transformers-${{ version }}.tar.gz
-  sha256: d8cdc156bc3627822d32cf90f9c3636b0d8b230042ecd4b3af6036c6ff64ee29
+  sha256: c3b82de2675715cd5618b2cd183a802efd3b72eaef104b5a08183af36c2cdf0a
   patches:
     # Use the public LogRecord API after the SDK removed its private module.
     - use-api-log-record.patch
